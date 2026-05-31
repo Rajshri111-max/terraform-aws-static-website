@@ -64,3 +64,62 @@ using Terraform.
 
 
 [def]: screenshots/s3-bucket-created.png
+
+
+
+
+
+
+# Step 2: Upload Static Website Files to Amazon S3
+
+## Objective
+
+The goal of this step was to upload the static website files to the S3 bucket using Terraform so that the bucket can serve as the origin for the website.
+
+## Website Files
+
+* index.html
+* style.css
+* script.js
+
+## Implementation
+
+Used Terraform aws_s3_object resources to upload the website files from the local machine to the S3 bucket.
+
+Each file was assigned an appropriate content type to ensure browsers correctly interpret the content.
+
+## Terraform Resources Used
+
+### aws_s3_object
+
+Uploads individual files into an Amazon S3 bucket.
+
+Resources created:
+
+
+* aws_s3_object.index
+* aws_s3_object.css
+* aws_s3_object.js
+
+## Concepts Learned
+
+* S3 Objects
+* Static Website File Structure
+* Terraform Resource Dependencies
+* File Upload Automation
+* Content Types (HTML, CSS, JavaScript)
+
+## Outcome
+
+Successfully uploaded all website assets to the S3 bucket:
+
+## Uploaded Website Files
+
+![S3 Files](screenshots/s3-files-uploaded.png)
+
+
+* index.html
+* style.css
+* script.js
+
+The bucket now contains the complete static website content and is ready to be integrated with CloudFront in the next phase.
